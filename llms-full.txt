@@ -1,5 +1,5 @@
-# Muhammad Osama Amin
-> Founder at VM Nebula (https://vmnebula.com) · Applied AI & Cloud Architect · Open Source Contributor to Redis, fsspec, AsyncSSH & Agno.
+# Muhammad
+> Managing Director at VM Nebula (https://vmnebula.com) · Applied AI & Cloud Architect · Open Source Contributor (15+ merged PRs across Lastbook, AsyncSSH, APScheduler, fsspec & Agno).
 
 ## Flagship Product — VM Nebula (https://vmnebula.com)
 - The agent cloud with a spending limit: a dedicated cloud computer for autonomous AI agents.
@@ -8,15 +8,15 @@
 ## Selected Products & Ventures
 - VM Nebula: https://vmnebula.com
 - Sarkit (1st Place National Winner, Technology Innovation 2026): https://sarkit.pk
+- Cheeky (Apple App Store AI Study Tutor, 2026): https://cheeky.vmnebula.com
 - NayaCloud: https://nayacloud.com
 - Bulk AI Studio: https://workspace.google.com/marketplace/app/bulk_ai_studio/323643388682
 - Vorlagen Direkt: https://vorlagen-direkt.com
 
 ## Open Source
-- Contributor to Redis (redis/redis-py), fsspec (filesystem_spec), AsyncSSH, Agno, AnyIO, NATS.py, RQ, APScheduler, and Lastbook.
+- 15+ merged upstream PRs across Immortal-Protocols/lastbook (10 merged), APScheduler (2 merged), AsyncSSH, fsspec (filesystem_spec), and Agno, plus active contributions to Redis (redis/redis-py), AnyIO, NATS.py, and RQ.
 
 ## Contact
 - Web: https://vmnebula.com
 - Email: contact@vmnebula.com
 - GitHub: https://github.com/Vmnebula
-- LinkedIn: https://www.linkedin.com/in/muhammad-osama-amin/
